@@ -791,7 +791,7 @@ CLASS zial_cl_log IMPLEMENTATION.
 
   METHOD zial_if_class_descr~get_own_class_name.
 
-    rv_class_name = zial_cl_clas=>get_name_by_object( io_object = NEW zial_cl_log( ) ).
+    rv_class_name = zial_cl_clas=>get_name_by_callstack( ).
 
   ENDMETHOD.
 
