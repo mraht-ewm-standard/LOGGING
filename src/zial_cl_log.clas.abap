@@ -798,8 +798,8 @@ CLASS zial_cl_log IMPLEMENTATION.
 
   METHOD zial_if_class_descr~implements_method.
 
-    rv_result = zial_cl_clas=>implements_method_by_object( io_object      = NEW zial_cl_log( )
-                                                           iv_method_name = iv_method_name ).
+    rv_result = zial_cl_clas=>implements_method_by_callstack( iv_class_name  = zial_if_class_descr~get_own_class_name( )
+                                                              iv_method_name = iv_method_name ).
 
   ENDMETHOD.
 
